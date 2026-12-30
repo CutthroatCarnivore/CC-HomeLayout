@@ -1,0 +1,11 @@
+out/
+*.ipa
+*.xcodeproj/
+*.log
+.venv/
+__pycache__/
+CC-Backup-*/
+*.json
+!Contents.json
+/test
+/SHA256SUMS
